@@ -146,7 +146,7 @@ node tools\review-05-official-slots.cjs   # 用官方真实 SlotCore 验证注�
 ## 兼容性
 
 - DSH 44.x（在 44.0.0 上开发与验证）
-- 依赖宿主提供的 `@deepseek-ai/dsh-client-locale`、`@deepseek-ai/dsh-client-ui-plugin-manager`（`>=0.2.0-rc.1 <0.3.0`）
+- 依赖宿主提供的 `@deepseek-ai/dsh-client-locale`、`@deepseek-ai/dsh-client-ui-plugin-manager`（`>=0.3.0-rc.4 <0.4.0`）
 - Windows：安装脚本用目录联接（junction）。Linux/macOS 改用符号链接即可，把脚本里的 `New-Item -ItemType Junction` 换成 `ln -s`
 
 ## 许可
